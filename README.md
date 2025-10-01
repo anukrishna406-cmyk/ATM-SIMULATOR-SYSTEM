@@ -8,7 +8,7 @@
 
 This project is a high-fidelity **Automated Teller Machine (ATM) Simulator** focused on demonstrating the integrity and security of a modern financial system.
 
-Our primary aim was to successfully implement a robust **Three-Tier Architecture**, strictly separating the:
+My primary aim was to successfully implement a robust **Three-Tier Architecture**, strictly separating the:
 1.  **Presentation Layer** (Java Swing UI)
 2.  **Business Logic Layer** (`AccountManager.java` - decoupled rules)
 3.  **Data Layer** (MySQL Persistence)
